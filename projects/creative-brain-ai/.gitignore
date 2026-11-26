@@ -1,0 +1,77 @@
+# Configuração local e segredos (só o modelo .env.example é versionado)
+.env
+.env.*
+!.env.example
+
+# Credenciais e tokens OAuth: nada desta pasta é versionado
+credentials/*
+!credentials/.gitkeep
+*.pem
+*.key
+*client_secret*.json
+*oauth-token*.json
+
+# Dados privados gerados localmente
+data/*
+!data/.gitkeep
+reports/*
+!reports/.gitkeep
+logs/*
+!logs/.gitkeep
+*.log
+npm-debug.log*
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Dependências e caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+coverage/
+.cache/
+
+# VIDEO EDITOR AI: vídeos, planos e renders ficam só no computador
+video-projects/*
+!video-projects/.gitkeep
+
+# Trava global para mídia pessoal (vídeos, áudios e máscaras nunca vão para o Git)
+*.mp4
+*.mov
+*.MOV
+*.mkv
+*.m4a
+*.wav
+*.mp3
+
+# Transcrição local: bibliotecas Python e modelos baixados (grandes, reinstaláveis)
+tools/transcribe/site-packages/
+tools/transcribe/models/
+
+# Segmentação (RVM, GPL-3.0): o modelo é baixado localmente e não é distribuído com o projeto
+tools/matte/models/*
+!tools/matte/models/PROVENANCE.json
+*.onnx
+
+# Creative Context Engine: o contexto REAL do criador é privado e fica só no computador.
+# Só os exemplos fictícios de context/examples/ são versionados.
+context/audience/*
+!context/audience/.gitkeep
+context/creator/*
+!context/creator/.gitkeep
+context/proposals/*
+!context/proposals/.gitkeep
+
+# Editores, sistemas operacionais e ferramentas locais
+.vscode/
+.idea/
+.claude/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

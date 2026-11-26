@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "audience-snapshot",
+  "example": "EXEMPLO FICTÍCIO — criador, números e preferências inventados para documentação e testes. Não representa nenhuma pessoa real.",
+  "platform": "instagram",
+  "recorded_at": "2026-01-15",
+  "period": {
+    "description": "últimos 30 dias",
+    "reference_date": "2026-01-15"
+  },
+  "validity": "Retrato do período acima. Não tratar como característica permanente da audiência; substituir por um novo retrato datado quando houver dados novos.",
+  "observed": {
+    "provenance": "observado",
+    "source": "Valores fictícios para exemplo",
+    "views_30d": 42000,
+    "top_country": {
+      "name": "Portugal",
+      "percent": 61.5
+    },
+    "top_language": {
+      "name": "português",
+      "percent": 88.0
+    },
+    "gender_percent": {
+      "homens": 45.0,
+      "mulheres": 55.0
+    },
+    "age_percent": {
+      "18-24": 30.0,
+      "25-34": 40.0,
+      "35-44": 20.0
+    },
+    "age_note": "Faixas não informadas somam 10,0%."
+  },
+  "declared": [
+    {
+      "provenance": "declarado",
+      "declared_at": "2026-01-15",
+      "statement": "Público formado principalmente por estudantes e pessoas que cozinham em casa.",
+      "basis": "Percepção do criador a partir dos comentários; não é inferência estatística.",
+      "usage_constraints": [
+        "Não presumir renda, escolaridade ou comportamento a partir desta informação.",
+        "Usar exemplos concretos com a voz do próprio criador."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "creator-identity",
+  "example": "EXEMPLO FICTÍCIO — criador, números e preferências inventados para documentação e testes. Não representa nenhuma pessoa real.",
+  "provenance": "declarado",
+  "declared_at": "2026-01-10",
+  "source": "Exemplo fictício incluído no repositório",
+  "positioning": {
+    "statement": "Explicar a ciência por trás da cozinha do dia a dia, com experimentos simples e honestos.",
+    "pillars": [
+      "ciência",
+      "culinária",
+      "experimentos",
+      "curiosidade"
+    ]
+  },
+  "communication_principle": "Rigor no conteúdo, leveza na forma.",
+  "editorial_direction": [
+    "Explicar um conceito por vídeo.",
+    "Mostrar o experimento antes da teoria.",
+    "Citar a fonte quando houver um dado.",
+    "Evitar promessas de resultado garantido."
+  ],
+  "editing_direction": [
+    "Ritmo calmo com cortes nos momentos de demonstração.",
+    "Legendas dinâmicas com hierarquia semântica.",
+    "Close nos detalhes do experimento.",
+    "B-roll contextual, não decorativo."
+  ],
+  "visual_identity": {
+    "aesthetic": [
+      "cozinha real",
+      "luz natural",
+      "minimalista"
+    ],
+    "values": [
+      "clareza",
+      "textura",
+      "proximidade"
+    ],
+    "avoid": [
+      "aparência de comercial",
+      "efeitos exagerados"
+    ],
+    "protagonism": "O experimento é o protagonista; o criador conduz."
+  },
+  "guardrails": [
+    "Nunca presumir renda, escolaridade, comportamento ou linguagem a partir de localização, gênero ou idade.",
+    "Não apresentar opinião como fato científico.",
+    "Diferenciar o que uma fonte afirma, interpretações e ideias originais."
+  ]
+}

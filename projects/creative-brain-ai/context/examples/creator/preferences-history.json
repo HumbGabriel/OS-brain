@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "preferences-history",
+  "example": "EXEMPLO FICTÍCIO — criador, números e preferências inventados para documentação e testes. Não representa nenhuma pessoa real.",
+  "note": "Preferências aprovadas pelo criador em etapas anteriores. Nunca apagar: mudanças entram como novas entradas com 'supersedes'.",
+  "entries": [
+    {
+      "id": "pref-2026-01-10-tom",
+      "provenance": "preferencia-aprovada",
+      "approved_at": "2026-01-10",
+      "source": "Exemplo fictício: aprovação do primeiro roteiro",
+      "area": "roteiro",
+      "value": [
+        "uma ideia central por roteiro",
+        "linguagem simples",
+        "pergunta no gancho"
+      ]
+    },
+    {
+      "id": "pref-2026-01-12-edicao",
+      "provenance": "preferencia-aprovada",
+      "approved_at": "2026-01-12",
+      "source": "Exemplo fictício: aprovação da prévia do primeiro vídeo",
+      "area": "edição",
+      "value": {
+        "pausas": "cortar pausas ≥ 0,5 s",
+        "transicoes": "corte seco"
+      }
+    },
+    {
+      "id": "pref-2026-01-20-edicao-v2",
+      "provenance": "preferencia-aprovada",
+      "approved_at": "2026-01-20",
+      "source": "Exemplo fictício: revisão da edição",
+      "area": "edição",
+      "supersedes": "pref-2026-01-12-edicao",
+      "value": {
+        "pausas": "cortar pausas ≥ 0,4 s",
+        "transicoes": "soft cut de 0,1 s"
+      }
+    },
+    {
+      "id": "pref-2026-01-21-legendas",
+      "provenance": "preferencia-aprovada",
+      "approved_at": "2026-01-21",
+      "source": "Exemplo fictício: escolha entre prévias de legenda",
+      "area": "legendas de vídeo",
+      "value": {
+        "preset": "limpo",
+        "observacao": "revelação por palavra e ênfase em cor de destaque"
+      }
+    }
+  ],
+  "tensions": [
+    {
+      "id": "tensao-2026-01-21-pausas",
+      "status": "aberta",
+      "between": [
+        "pref-2026-01-20-edicao-v2 (cortar pausas ≥ 0,4 s)",
+        "identity.editing_direction ('Ritmo calmo')"
+      ],
+      "proposal": "Marcar manualmente as pausas de demonstração que devem ficar. Até o criador decidir, a regra aprovada de corte continua valendo.",
+      "provenance": "proposta"
+    }
+  ]
+}

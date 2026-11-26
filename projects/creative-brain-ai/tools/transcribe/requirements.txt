@@ -1,0 +1,11 @@
+# Transcrição local (npm run video:transcribe) — Python 3.12.
+# Versões que estão instaladas e em uso no ambiente de referência (Windows 11).
+#
+# Windows (padrão do projeto, sem venv por causa do Smart App Control):
+#   uv python install 3.12
+#   <python 3.12 do uv> -m pip install --target tools/transcribe/site-packages -r tools/transcribe/requirements.txt
+#
+# Outros sistemas: instale no Python que TRANSCRIBE_PYTHON aponta (ou no python3 do PATH),
+# ou use o mesmo --target acima. Não verificado ponta a ponta fora do Windows.
+faster-whisper==1.2.1
+numpy==2.5.5

@@ -1,0 +1,6 @@
+# Normaliza finais de linha entre Windows e Linux; binários nunca são convertidos.
+* text=auto
+*.svg text
+*.png binary
+*.jpg binary
+*.onnx binary

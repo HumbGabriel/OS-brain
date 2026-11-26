@@ -1,0 +1,29 @@
+{
+  "model": "rvm_mobilenetv3_fp32.onnx",
+  "project": "Robust Video Matting (RVM) — Official repository for the paper 'Robust High-Resolution Video Matting with Temporal Guidance' (WACV 2022)",
+  "authors": ["Shanchuan Lin", "Linjie Yang", "Imran Saleemi", "Soumyadip Sengupta"],
+  "organization": "ByteDance Inc.",
+  "repository": "https://github.com/PeterL1n/RobustVideoMatting",
+  "release": "v1.0.0 (assets de 2021-09-17)",
+  "url": "https://github.com/PeterL1n/RobustVideoMatting/releases/download/v1.0.0/rvm_mobilenetv3_fp32.onnx",
+  "bytes": 14975696,
+  "sha256": "88d4531297118f595bf2fd60f6f566aec2e559393802d1f436c380f0cbbd2828",
+  "downloaded_at": "2026-11-18",
+  "authorized_by": "criador (protótipo EDITORIAL CINEMÁTICO, somente o modelo necessário)",
+  "license": {
+    "name": "GPL-3.0",
+    "source": "LICENSE do repositório (GNU GPL v3, 29 June 2007); README: 'Code is re-released under GPL-3.0 license' (2021-09-16)",
+    "weights_note": "Nenhuma licença separada para os pesos foi encontrada no README, no release nem na documentação.",
+    "implications": [
+      "Uso pessoal/local: sem restrição prática.",
+      "O arquivo .onnx NÃO é versionado nem distribuído com o Creative Brain AI (fica fora do Git).",
+      "Se o projeto for publicado como open source com licença não-GPL, o RVM deve continuar sendo um componente opcional baixado pelo usuário, e a integração deve ser revisada; distribuir código derivado do RVM junto exigiria compatibilidade com GPL-3.0."
+    ]
+  },
+  "onnx": {
+    "opset": 12,
+    "inputs": ["src [B,3,H,W] float32 0–1", "r1i..r4i (estados recorrentes, início zeros [1,1,1,1])", "downsample_ratio [1] float32"],
+    "outputs": ["fgr", "pha (alpha 0–1)", "r1o..r4o"],
+    "downsample_ratio_portrait_1080x1920": 0.25
+  }
+}

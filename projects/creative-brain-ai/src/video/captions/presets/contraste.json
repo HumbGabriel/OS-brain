@@ -1,0 +1,81 @@
+{
+  "name": "contraste",
+  "description": "Caixa alta em toda a legenda, contorno grosso e destaque frio. Mais energia, estilo 'criador de cortes'.",
+  "font": {
+    "family": "Segoe UI Black",
+    "file": "seguibl.ttf",
+    "fallbacks": [
+      {
+        "family": "Inter Black",
+        "file": "Inter-Black.otf"
+      },
+      {
+        "family": "Montserrat Black",
+        "file": "Montserrat-Black.ttf"
+      },
+      {
+        "family": "DejaVu Sans",
+        "file": "DejaVuSans.ttf"
+      }
+    ]
+  },
+  "colors": {
+    "text": "#FFFFFF",
+    "active": "#7CF3FF",
+    "accent": "#7CF3FF",
+    "stroke": "#000000",
+    "shadow": "#000000"
+  },
+  "stroke": {
+    "width": 5
+  },
+  "shadow": {
+    "blur": 6,
+    "offset_y": 5,
+    "alpha": 0.45
+  },
+  "timing": {
+    "min_beat": 0.6,
+    "lead_in": 0.04,
+    "hold": 0.12,
+    "max_gap": 0.4,
+    "max_duration": 2.6
+  },
+  "modes": {
+    "conversacao": {
+      "size": 78,
+      "y": 1320,
+      "max_chars_per_line": 13,
+      "max_lines": 2,
+      "entry": "pop",
+      "exit": "fade",
+      "word_reveal": false,
+      "active_word": true,
+      "casing": "upper"
+    },
+    "enfase": {
+      "size": 78,
+      "keyword_size": 102,
+      "keyword_color": "accent",
+      "y": 1290,
+      "max_chars_per_line": 12,
+      "max_lines": 2,
+      "entry": "pop",
+      "exit": "fade",
+      "word_reveal": false,
+      "active_word": true,
+      "casing": "upper"
+    },
+    "impacto": {
+      "size": 112,
+      "y": 1260,
+      "max_chars_per_line": 10,
+      "max_lines": 2,
+      "entry": "zoom-in",
+      "exit": "fade",
+      "word_reveal": false,
+      "active_word": false,
+      "casing": "upper"
+    }
+  }
+}

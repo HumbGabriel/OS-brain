@@ -1,0 +1,70 @@
+# ============================================================================
+# OS Brain — .gitignore GLOBAL
+# Proteções que valem para TODOS os projetos do monorepo.
+# Cada projeto mantém o próprio .gitignore (ex.: projects/creative-brain-ai/.gitignore)
+# com as regras específicas dele; as duas camadas se somam.
+# ============================================================================
+
+# --- Segredos e configuração local (em qualquer pasta) ---
+.env
+.env.*
+!.env.example
+**/credentials/*
+!**/credentials/.gitkeep
+*.pem
+*.key
+*.p12
+*.pfx
+*client_secret*.json
+*oauth-token*.json
+*service-account*.json
+
+# --- Dados locais e bancos ---
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.log
+npm-debug.log*
+
+# --- Mídia pessoal (nunca vai para o Git) ---
+*.mp4
+*.mov
+*.MOV
+*.mkv
+*.avi
+*.m4a
+*.wav
+*.mp3
+*.heic
+*.HEIC
+
+# --- Modelos de IA baixados (grandes e com licenças próprias) ---
+*.onnx
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.bin
+
+# --- Dependências e caches ---
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+site-packages/
+coverage/
+.cache/
+dist/
+
+# --- Editores, assistentes e sistema operacional ---
+.vscode/
+.idea/
+.claude/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

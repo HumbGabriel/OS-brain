@@ -1,0 +1,6 @@
+# PROTÓTIPO OPCIONAL — máscara de pessoa com Robust Video Matting (RVM) via onnxruntime em CPU.
+# Não faz parte do pipeline padrão. O modelo .onnx (GPL-3.0) NÃO é distribuído:
+# baixe-o você mesmo seguindo tools/matte/models/PROVENANCE.json e confira o SHA-256.
+# Versões que estão instaladas e em uso no ambiente de referência (Windows 11, Python 3.12).
+onnxruntime==1.32.0
+numpy==2.5.5

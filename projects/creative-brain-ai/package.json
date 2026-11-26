@@ -1,0 +1,37 @@
+{
+  "name": "creative-brain-ai",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HumbGabriel/OS-brain.git",
+    "directory": "projects/creative-brain-ai"
+  },
+  "keywords": ["second-brain", "creative-ai", "video-editing", "ffmpeg", "whisper", "captions", "gemini", "obsidian", "content-creation", "local-first"],
+  "type": "module",
+  "description": "Creative Brain AI — Your Second Brain. Your Creative Engine. An open-source AI-powered creative operating system: knowledge from video, creative context and a local video editor.",
+  "scripts": {
+    "auth:youtube": "node src/auth-youtube.js",
+    "run": "node src/run.js",
+    "run:dry": "node src/run.js --dry-run",
+    "hermes:schedule:install": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-hermes-cron.ps1",
+    "hermes:schedule:remove": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/remove-hermes-cron.ps1",
+    "test": "node --test test/obsidian.test.js test/ingest.test.js test/video/probe.test.js test/video/render.test.js test/video/transitions.test.js test/video/plan.test.js test/video/captions-engine.test.js test/video/portability.test.js test/context.test.js",
+    "ingest": "node src/ingest-cli.js",
+    "video:probe": "node src/video/video-probe-cli.js",
+    "video:transcribe": "node src/video/transcribe-cli.js",
+    "video:render": "node src/video/render-cli.js",
+    "video:plan": "node src/video/plan-cli.js",
+    "video:captions": "node src/video/captions-cli.js",
+    "context:check": "node src/context/context-cli.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "dotenv": "^17.2.3",
+    "googleapis": "^160.0.0"
+  }
+}

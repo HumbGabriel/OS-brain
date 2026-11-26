@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">Creative Brain AI — architecture</title>
+  <desc id="d">Inputs flow into four modules: knowledge pipeline (Gemini), Obsidian writer library, Creative Context Engine and VIDEO EDITOR AI. Outputs are stored locally.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#A855F7"/>
+    </marker>
+    <linearGradient id="hl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6D28D9"/><stop offset="1" stop-color="#9333EA"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#312044" stroke-width="1" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="760" fill="#08060D"/>
+  <rect width="1200" height="760" fill="url(#grid)"/>
+
+  <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
+    <text x="40" y="48" fill="#D8B4FE" font-size="24" font-weight="800">Creative Brain AI · Architecture</text>
+    <text x="40" y="72" fill="#A855F7" font-size="13" letter-spacing="2">LOCAL-FIRST · NODE.JS 20+ · PYTHON 3.12 · FFMPEG</text>
+
+    <!-- serviços externos -->
+    <rect x="420" y="96" width="420" height="58" rx="10" fill="none" stroke="#A855F7" stroke-dasharray="6 5"/>
+    <text x="436" y="118" fill="#A855F7" font-size="11" letter-spacing="2">EXTERNAL APIS (OPTIONAL PER MODULE)</text>
+    <text x="436" y="141" fill="#D8B4FE" font-size="14">Gemini API (video understanding) · YouTube Data API v3</text>
+
+    <!-- colunas -->
+    <text x="40" y="190" fill="#A855F7" font-size="12" letter-spacing="3">INPUTS</text>
+    <text x="330" y="190" fill="#A855F7" font-size="12" letter-spacing="3">MODULES</text>
+    <text x="930" y="190" fill="#A855F7" font-size="12" letter-spacing="3">LOCAL OUTPUTS</text>
+
+    <!-- entradas -->
+    <g font-size="14" fill="#D8B4FE">
+      <rect x="40" y="206" width="240" height="56" rx="10" fill="#312044"/>
+      <text x="56" y="230">Private YouTube playlist</text><text x="56" y="250" font-size="12" opacity="0.7">OAuth youtube.readonly</text>
+      <rect x="40" y="278" width="240" height="56" rx="10" fill="#312044"/>
+      <text x="56" y="302">Single YouTube URL</text><text x="56" y="322" font-size="12" opacity="0.7">public videos only</text>
+      <rect x="40" y="368" width="240" height="56" rx="10" fill="#312044"/>
+      <text x="56" y="392">Creator context (JSON)</text><text x="56" y="412" font-size="12" opacity="0.7">context/ · private, git-ignored</text>
+      <rect x="40" y="500" width="240" height="56" rx="10" fill="#312044"/>
+      <text x="56" y="524">Raw video file</text><text x="56" y="544" font-size="12" opacity="0.7">phone footage, any resolution</text>
+    </g>
+
+    <!-- pipeline de conhecimento -->
+    <rect x="330" y="206" width="540" height="128" rx="12" fill="#120B1F" stroke="#6D28D9" stroke-width="1.5"/>
+    <text x="350" y="232" fill="#D8B4FE" font-size="16" font-weight="700">Knowledge pipeline</text>
+    <g font-size="13" fill="#D8B4FE">
+      <rect x="350" y="246" width="240" height="72" rx="8" fill="#312044"/>
+      <text x="364" y="270" font-weight="600">Daily digest</text>
+      <text x="364" y="290" opacity="0.8">npm run run · SQLite dedup</text>
+      <text x="364" y="308" opacity="0.8">1 Gemini call per batch</text>
+      <rect x="610" y="246" width="240" height="72" rx="8" fill="#312044"/>
+      <text x="624" y="270" font-weight="600">Single-video ingest</text>
+      <text x="624" y="290" opacity="0.8">npm run ingest · JSON output</text>
+      <text x="624" y="308" opacity="0.8">claims / interpretations / ideas</text>
+    </g>
+
+    <!-- contexto + obsidian -->
+    <rect x="330" y="352" width="262" height="88" rx="12" fill="#120B1F" stroke="#6D28D9" stroke-width="1.5"/>
+    <text x="348" y="378" fill="#D8B4FE" font-size="16" font-weight="700">Creative Context Engine</text>
+    <text x="348" y="400" fill="#D8B4FE" font-size="13" opacity="0.8">provenance-tagged brand context</text>
+    <text x="348" y="420" fill="#D8B4FE" font-size="13" opacity="0.8">npm run context:check</text>
+    <rect x="608" y="352" width="262" height="88" rx="12" fill="#120B1F" stroke="#6D28D9" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="626" y="378" fill="#D8B4FE" font-size="16" font-weight="700">Obsidian writer</text>
+    <text x="626" y="400" fill="#D8B4FE" font-size="13" opacity="0.8">tested library · no CLI yet</text>
+    <text x="626" y="420" fill="#D8B4FE" font-size="13" opacity="0.8">never overwrites · sandboxed</text>
+
+    <!-- editor de vídeo (destaque) -->
+    <rect x="330" y="462" width="540" height="196" rx="14" fill="url(#hl)" opacity="0.18"/>
+    <rect x="330" y="462" width="540" height="196" rx="14" fill="none" stroke="#A855F7" stroke-width="2.5"/>
+    <text x="350" y="490" fill="#D8B4FE" font-size="18" font-weight="800">VIDEO EDITOR AI</text>
+    <text x="512" y="490" fill="#A855F7" font-size="12" letter-spacing="2">FIRST-CLASS MODULE · 100% LOCAL</text>
+    <g font-size="13" fill="#D8B4FE" text-anchor="middle">
+      <rect x="350" y="508" width="88" height="56" rx="8" fill="#312044"/><text x="394" y="532" font-weight="700">probe</text><text x="394" y="550" font-size="11" opacity="0.75">ffprobe</text>
+      <rect x="454" y="508" width="88" height="56" rx="8" fill="#312044"/><text x="498" y="532" font-weight="700">transcribe</text><text x="498" y="550" font-size="11" opacity="0.75">faster-whisper</text>
+      <rect x="558" y="508" width="88" height="56" rx="8" fill="#312044"/><text x="602" y="532" font-weight="700">plan</text><text x="602" y="550" font-size="11" opacity="0.75">silence cuts</text>
+      <rect x="662" y="508" width="88" height="56" rx="8" fill="#312044"/><text x="706" y="532" font-weight="700">render</text><text x="706" y="550" font-size="11" opacity="0.75">FFmpeg</text>
+      <rect x="766" y="508" width="88" height="56" rx="8" fill="#312044"/><text x="810" y="532" font-weight="700">captions</text><text x="810" y="550" font-size="11" opacity="0.75">ASS · presets</text>
+    </g>
+    <g stroke="#A855F7" stroke-width="1.6" marker-end="url(#a)">
+      <line x1="438" y1="536" x2="452" y2="536"/><line x1="542" y1="536" x2="556" y2="536"/>
+      <line x1="646" y1="536" x2="660" y2="536"/><line x1="750" y1="536" x2="764" y2="536"/>
+    </g>
+    <text x="350" y="592" fill="#D8B4FE" font-size="12" opacity="0.85">Human review between plan and render · versioned outputs · never overwrites sources</text>
+    <rect x="350" y="606" width="250" height="36" rx="8" fill="none" stroke="#A855F7" stroke-dasharray="5 4"/>
+    <text x="364" y="629" fill="#D8B4FE" font-size="12">RVM person matte · optional prototype</text>
+
+    <!-- saídas -->
+    <g font-size="14" fill="#D8B4FE">
+      <rect x="930" y="230" width="230" height="56" rx="10" fill="#312044"/>
+      <text x="946" y="254">reports/YYYY-MM-DD.md</text><text x="946" y="274" font-size="12" opacity="0.7">daily insight digest</text>
+      <rect x="930" y="352" width="230" height="56" rx="10" fill="#312044"/>
+      <text x="946" y="376">Creative brief</text><text x="946" y="396" font-size="12" opacity="0.7">for AI-assisted scripts and edits</text>
+      <rect x="930" y="500" width="230" height="110" rx="10" fill="#312044"/>
+      <text x="946" y="524">video-projects/&lt;name&gt;/</text>
+      <text x="946" y="546" font-size="12" opacity="0.75">transcript/ · edit-plan.vN.json</text>
+      <text x="946" y="566" font-size="12" opacity="0.75">renders/*.mp4</text>
+      <text x="946" y="586" font-size="12" opacity="0.75">captions/*.ass · previews</text>
+    </g>
+
+    <!-- setas -->
+    <g stroke="#A855F7" stroke-width="1.8" fill="none" marker-end="url(#a)">
+      <path d="M280 234 H328"/>
+      <path d="M280 306 H328"/>
+      <path d="M280 396 H328"/>
+      <path d="M280 528 H328"/>
+      <path d="M870 270 H928"/>
+      <path d="M592 420 H600 V451 H900 V384 H928"/>
+      <path d="M870 556 H928"/>
+      <path d="M630 156 V204"/>
+    </g>
+
+    <!-- rodapé -->
+    <rect x="40" y="690" width="1120" height="44" rx="10" fill="#120B1F" stroke="#312044"/>
+    <text x="60" y="717" fill="#D8B4FE" font-size="13">Secrets live only in <tspan fill="#A855F7">.env</tspan> and <tspan fill="#A855F7">credentials/</tspan> (git-ignored) · Personal media and audience data never leave the machine · Tests run offline</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0YzJmNzUxZS1jYzM2LTRjMGQtOTIzYi1jNmM0NmZiOTcyNjUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHLwrPdLT/GTMAY/+ozW0xsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphYjlmZjYxYi01YzA5LTRhZTEtYjBhMC0yMzhmNDZhYjEzZjFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoKyng8B4NxPsVFcWjgpZSRAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggiZV9QaLBLMZMjOjsgP4ThNcpZbLVgmcd7WVJv73NDbakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHXLKLf6D2xA9HP4HRgSphYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDYYMfQz5inVqyaZtcS0C0wDaNJK6op7HKeiyj2GsxSDZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSGlZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjRjMmY3NTFlLWNjMzYtNGMwZC05MjNiLWM2YzQ2ZmI5NzI2NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNkZDBkNWRhLTcwN2EtNGU1NC1iNmNkLTU4NjgzODMzNzgyOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCJlX1BosEsxkyM6OyA/hOE1yllstWCZx3tZUm/vc0NtqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg8NxEo6DOb+tKJES8n3y0lpj+8ZWURBklm+Il86ZnqZWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggb9HDUV4fvv8VU3QltDA1BvnjxNNvfhQj0aBorYLB6aB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJNVkfAG1OYGQs9JeiSouTkv5Xx8cWn7fveJcoeQO/wYNn7NZ3qIXqz5BI2obYpvkfSVU3D9TrdbS8+/sk8//h8=</c2pa:manifest></metadata></svg>

@@ -1,0 +1,17 @@
+{
+  "name": "marca-teste",
+  "description": "TESTE da paleta provisória (pendente): off-white, destaque âmbar e impacto em caixa vinho. Derivado do preset aprovado 'limpo'.",
+  "status": "teste — não aprovado como identidade definitiva",
+  "palette_source": "context/proposals/palette-2026-11-18.json",
+  "derived_from": "limpo",
+  "font": { "family": "Segoe UI Black", "file": "seguibl.ttf", "fallbacks": [{ "family": "Inter Black", "file": "Inter-Black.otf" }, { "family": "Montserrat Black", "file": "Montserrat-Black.ttf" }, { "family": "DejaVu Sans", "file": "DejaVuSans.ttf" }] },
+  "colors": { "text": "#F5F1E8", "active": "#D7A34A", "accent": "#D7A34A", "stroke": "#101114", "shadow": "#101114" },
+  "stroke": { "width": 3 },
+  "shadow": { "blur": 9, "offset_y": 6, "alpha": 0.55 },
+  "timing": { "min_beat": 0.7, "lead_in": 0.05, "hold": 0.15, "max_gap": 0.45, "max_duration": 3.2 },
+  "modes": {
+    "conversacao": { "size": 76, "y": 1330, "max_chars_per_line": 16, "max_lines": 2, "entry": "slide-up", "exit": "fade", "word_reveal": true, "active_word": true, "casing": "normal" },
+    "enfase": { "size": 78, "keyword_size": 100, "keyword_color": "accent", "y": 1300, "max_chars_per_line": 15, "max_lines": 2, "entry": "pop", "exit": "fade", "word_reveal": false, "active_word": true, "casing": "normal" },
+    "impacto": { "size": 96, "y": 1260, "max_chars_per_line": 12, "max_lines": 2, "entry": "zoom-in", "exit": "fade", "word_reveal": false, "active_word": false, "casing": "upper", "box": { "color": "#9D3434", "padding": 16 } }
+  }
+}

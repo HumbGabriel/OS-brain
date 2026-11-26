@@ -1,0 +1,19 @@
+{
+  "name": "os-brain",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OS Brain — an open-source ecosystem of AI-powered operating systems (monorepo).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HumbGabriel/OS-brain.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "install:creative-brain": "npm --prefix projects/creative-brain-ai install",
+    "test:creative-brain": "npm --prefix projects/creative-brain-ai test",
+    "test": "npm run test:creative-brain"
+  }
+}

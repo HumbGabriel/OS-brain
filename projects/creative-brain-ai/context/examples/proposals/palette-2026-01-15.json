@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "kind": "palette-proposal",
+  "example": "EXEMPLO FICTÍCIO — criador, números e preferências inventados para documentação e testes. Não representa nenhuma pessoa real.",
+  "provenance": "proposta",
+  "status": "pendente",
+  "proposed_at": "2026-01-15",
+  "source": "Paleta fictícia para exemplo",
+  "decision": null,
+  "colors": [
+    {
+      "name": "Grafite",
+      "hex": "#1B1D21"
+    },
+    {
+      "name": "Creme",
+      "hex": "#F2EDE4"
+    },
+    {
+      "name": "Verde-sálvia",
+      "hex": "#8FA98B"
+    }
+  ],
+  "suggested_roles": {
+    "provenance": "proposta",
+    "note": "Sugestão técnica baseada em contraste (WCAG); não aprovada."
+  }
+}

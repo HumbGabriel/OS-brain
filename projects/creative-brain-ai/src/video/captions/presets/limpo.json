@@ -1,0 +1,81 @@
+{
+  "name": "limpo",
+  "description": "Branco com sombra difusa, destaque quente discreto. Conversa natural, impacto em caixa alta.",
+  "font": {
+    "family": "Segoe UI Black",
+    "file": "seguibl.ttf",
+    "fallbacks": [
+      {
+        "family": "Inter Black",
+        "file": "Inter-Black.otf"
+      },
+      {
+        "family": "Montserrat Black",
+        "file": "Montserrat-Black.ttf"
+      },
+      {
+        "family": "DejaVu Sans",
+        "file": "DejaVuSans.ttf"
+      }
+    ]
+  },
+  "colors": {
+    "text": "#FFFFFF",
+    "active": "#FFD36E",
+    "accent": "#FFB627",
+    "stroke": "#101010",
+    "shadow": "#000000"
+  },
+  "stroke": {
+    "width": 3
+  },
+  "shadow": {
+    "blur": 9,
+    "offset_y": 6,
+    "alpha": 0.55
+  },
+  "timing": {
+    "min_beat": 0.7,
+    "lead_in": 0.05,
+    "hold": 0.15,
+    "max_gap": 0.45,
+    "max_duration": 3.2
+  },
+  "modes": {
+    "conversacao": {
+      "size": 76,
+      "y": 1330,
+      "max_chars_per_line": 16,
+      "max_lines": 2,
+      "entry": "slide-up",
+      "exit": "fade",
+      "word_reveal": true,
+      "active_word": true,
+      "casing": "normal"
+    },
+    "enfase": {
+      "size": 78,
+      "keyword_size": 100,
+      "keyword_color": "accent",
+      "y": 1300,
+      "max_chars_per_line": 15,
+      "max_lines": 2,
+      "entry": "pop",
+      "exit": "fade",
+      "word_reveal": false,
+      "active_word": true,
+      "casing": "normal"
+    },
+    "impacto": {
+      "size": 104,
+      "y": 1260,
+      "max_chars_per_line": 11,
+      "max_lines": 2,
+      "entry": "zoom-in",
+      "exit": "fade",
+      "word_reveal": false,
+      "active_word": false,
+      "casing": "upper"
+    }
+  }
+}
