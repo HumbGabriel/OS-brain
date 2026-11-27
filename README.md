@@ -1,35 +1,86 @@
 <p align="center">
-  <img src="docs/assets/os-brain-banner.svg" alt="OS Brain — AI-powered operating systems, built in the open." width="100%">
+  <img src="docs/assets/os-brain-banner.svg" alt="OS Brain — Your Personal Intelligence Operating System" width="100%">
 </p>
 
 <p align="center">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-6D28D9?style=flat-square">
   <img alt="Monorepo" src="https://img.shields.io/badge/repo-monorepo-9333EA?style=flat-square">
   <img alt="Primary platform: Windows 11" src="https://img.shields.io/badge/platform-Windows%2011-A855F7?style=flat-square">
-  <img alt="Projects: 1 available, 2 planned" src="https://img.shields.io/badge/projects-1%20available%20%C2%B7%202%20planned-312044?style=flat-square">
+  <img alt="Development: active" src="https://img.shields.io/badge/development-active-312044?style=flat-square">
 </p>
 
-<p align="center">
-  <a href="#english">English</a> · <a href="#português">Português (Brasil)</a>
-</p>
+<h2 align="center">Your Personal Intelligence Operating System.</h2>
+<p align="center"><strong>Think. Create. Automate. Evolve.</strong></p>
+<p align="center">Automate bureaucracy. Preserve creativity. Amplify intelligence.</p>
+<p align="center"><a href="#english">English</a> · <a href="#português">Português (Brasil)</a></p>
 
 ---
 
 ## English
 
-**OS Brain** is an open-source ecosystem of AI-powered operating systems, developed as a single monorepo. Each project is independent (its own dependencies, configuration, tests and documentation), and all of them share the same principles: local-first data, frugal and transparent use of AI, no silent overwrites, and no personal data in the repository.
+**OS Brain** is an open-source initiative to build a personal intelligence operating system: a modular AI ecosystem designed to progressively automate the operational and administrative workload of everyday life.
 
-<p align="center">
-  <img src="docs/assets/ecosystem.svg" alt="OS Brain ecosystem diagram" width="100%">
-</p>
+The goal is not to outsource human thinking, but to free up time and attention for learning, creativity, strategy and decision-making. A personal executive assistant coordinates specialized capabilities, with WhatsApp as the intended primary interface and local-first knowledge management.
 
-### Projects
+### Ecosystem
 
-| Project | Status | Description |
+| Module | Development status | Purpose |
 |---|---|---|
-| [**Creative Brain AI**](projects/creative-brain-ai/) | ✅ Available · v0.2 | *Your Second Brain. Your Creative Engine.* Insights from video with Gemini, a provenance-tagged creative context, and **VIDEO EDITOR AI**, a local pipeline that transcribes, cuts and captions short vertical videos. |
-| Personal OS AI | 🗓️ Planned | Reserved slot at `projects/personal-os-ai/`. It will be added after its own security and privacy review. |
-| OS Brain Core | 🗓️ Planned | `core/`: shared foundation, extracted from the projects only when real duplication appears. |
+| [**Creative Brain AI**](projects/creative-brain-ai/) | Available · v0.2 | Your Second Brain. Your Creative Engine. Video insights with Gemini, provenance-tagged creative context and VIDEO EDITOR AI, a local pipeline for transcribing, cutting and captioning short vertical videos. |
+| Personal OS AI | Local prototype · in validation | Personal executive assistant and orchestration through Hermes and WhatsApp. |
+| Voice Brain | Local implementation · in validation | Local speech transcription and private thought capture. |
+| Creative Brain Bridge | In development · simulated tests | Connect video capture through WhatsApp to Creative Brain, Obsidian and local semantic retrieval. |
+| OCTOPUS | Local implementation · release pending | Knowledge organization, semantic indexing and connections. |
+| Self Insight Engine | Private experiment | Longitudinal reflection and insight discovery, with separate access controls. |
+| OS Brain Core | Planned | Shared routing, jobs, quotas, permissions, resource management and notifications. |
+| Life Manager | Planned | Tasks, reminders, calendar and daily planning. |
+| Personal Backoffice | Long-term vision | Memory, proactive briefings, projects, communication, documents and finances. |
+
+Only Creative Brain AI is currently distributed as an available implementation in this repository. Local prototypes and private experiments are not public releases. Planned capabilities are not promises of current functionality.
+
+### Architecture
+
+```mermaid
+flowchart TD
+    U[Human direction and approval] <--> W[WhatsApp]
+    W <--> P[Personal OS AI]
+    P <--> C[OS Brain Core - planned]
+    C --> V[Voice Brain]
+    C --> B[Creative Brain Bridge]
+    C --> L[Life Manager - planned]
+    C --> A[Personal Backoffice - planned]
+    B --> CB[Creative Brain AI]
+    B --> O[OCTOPUS - local]
+    O --> K[Obsidian]
+    B --> K
+    V --> R[Private local archive]
+    S[Self Insight Engine - separate private environment]
+    classDef brain fill:#312044,stroke:#A855F7,color:#FFFFFF;
+    class P,C,CB,O brain;
+```
+
+*Target architecture, not a diagram of fully deployed integrations. Private archives and Self Insight Engine remain separately controlled; integration requires explicit authorization.*
+
+### Design principles
+
+- **Human direction, AI operations.** Automate repetitive work; preserve human judgment and approval for sensitive actions.
+- **Local-first privacy.** Keep private archives, databases and credentials out of Git. External processing is subject to explicit data policies.
+- **Frugal, honest AI.** Enforce configured budgets, coordinate quotas and distinguish source claims from AI interpretations. Free-tier availability is not a permanent guarantee.
+- **Non-destructive by default.** Preserve sources and avoid silent overwrites or unauthorized deletion.
+- **Modular by design.** Extract shared infrastructure into `core/` only when real modules demonstrate the need. Preserve independent security barriers.
+- **Test before autonomy.** Prefer offline tests and controlled real-world validation before enabling automated routines.
+
+### Roadmap
+
+| Stage | Focus |
+|---|---|
+| Foundation | Stabilize Personal OS and validate safety controls. |
+| Capture | Validate Voice Brain and Creative Brain Bridge; coordinate Daily Insights quotas. |
+| Core | Extract proven shared infrastructure. |
+| Life Automation | Natural-language tasks, reminders and planning. |
+| Proactive Intelligence | Briefings, approved memory and project follow-up. |
+| Personal Backoffice | Communication, documents and finance, with explicit permissions. |
+| Autonomous OS | Coordinate authorized routines across modules. |
 
 ### Quick start — Creative Brain AI
 
@@ -41,53 +92,88 @@ Copy-Item .env.example .env      # edit it; never commit it
 npm test                         # offline: no network, no paid APIs
 ```
 
-You can also run the tests from the repository root: `npm test` (it delegates to the project). Full guide: [projects/creative-brain-ai/README.md](projects/creative-brain-ai/README.md).
+You can also run `npm test` from the repository root. Full guide: [Creative Brain AI README](projects/creative-brain-ai/README.md).
 
 ### Repository layout
 
-```
+```text
 OS-brain/
 ├── projects/
-│   ├── creative-brain-ai/    # available: code, tests, docs, own .gitignore and LICENSE
-│   └── personal-os-ai/       # reserved (planned)
-├── core/                     # OS Brain Core (planned)
-├── docs/                     # ecosystem docs, roadmap and visual assets
-├── package.json              # root helper scripts only (no dependencies, no workspaces yet)
-└── .gitignore                # global protections; each project keeps its own
+│   ├── creative-brain-ai/    # available: code, tests and docs
+│   └── personal-os-ai/       # reserved; release pending
+├── core/                     # shared foundation (planned)
+├── docs/                     # strategy, architecture and visual assets
+├── package.json              # root helper scripts
+└── .gitignore                # global protections
 ```
 
 ### Platform support
 
-Windows 11 is the primary platform. On Linux, the Creative Brain AI test suite passes (Node.js 22 + FFmpeg); end-to-end workflows are not verified. macOS is not tested. Details are in each project's README.
+Windows 11 is the primary platform. The Creative Brain AI test suite has passed on Linux (Node.js 22 + FFmpeg); end-to-end workflows have not been verified there. macOS is untested. See each project's README for requirements.
 
-### Principles
+### Documentation
 
-1. **Local-first.** Media, personal context, databases and credentials stay on your machine and are git-ignored.
-2. **Frugal, honest AI.** Hard cost ceilings, one call per batch where possible, and AI claims kept separate from interpretation.
-3. **Never destroy.** Outputs are versioned; sources are read-only.
-4. **Independent projects.** No cross-project imports until something is deliberately promoted to `core/`.
-5. **Offline tests.** No network and no paid APIs in any test suite.
+| Document | Description |
+|---|---|
+| [Vision](docs/VISION.md) | Mission and strategic direction |
+| [Architecture](docs/ARCHITECTURE.md) | Modules, data flows and trust boundaries |
+| [Privacy](docs/PRIVACY.md) | Data classification and processing rules |
+| [Autonomy](docs/AUTONOMY.md) | Autonomy levels and approval criteria |
+| [Roadmap](docs/ROADMAP.md) | Development priorities |
+| [Innovation Backlog](docs/BACKLOG.md) | Proposed capabilities and prioritization |
 
 ### Contributing, security and license
 
-- [CONTRIBUTING.md](CONTRIBUTING.md), plus each project's own rules
-- [SECURITY.md](SECURITY.md): private vulnerability reporting
-- [docs/ROADMAP.md](docs/ROADMAP.md)
-- [MIT License](LICENSE). Each project also carries its own `LICENSE` and `THIRD_PARTY_NOTICES.md`.
+- [CONTRIBUTING.md](CONTRIBUTING.md), plus each project's own rules.
+- [SECURITY.md](SECURITY.md): private vulnerability reporting.
+- [MIT License](LICENSE). See individual project licenses and third-party notices for applicable terms.
 
 ---
 
 ## Português
 
-O **OS Brain** é um ecossistema open source de sistemas operacionais movidos a IA, desenvolvido num único monorepo. Cada projeto é independente (dependências, configuração, testes e documentação próprios), e todos seguem os mesmos princípios: dados locais, uso de IA econômico e transparente, nada sobrescrito em silêncio e nenhum dado pessoal no repositório.
+O **OS Brain** é uma iniciativa open source para construir um sistema operacional de inteligência pessoal: um ecossistema modular de IA voltado a automatizar progressivamente a carga operacional, administrativa e burocrática da vida.
 
-### Projetos
+O objetivo não é terceirizar o pensamento humano, mas recuperar tempo e atenção para aprender, criar, empreender e tomar decisões. Um secretário executivo digital coordena capacidades especializadas, com o WhatsApp como interface principal pretendida e gestão de conhecimento local-first.
 
-| Projeto | Estado | Descrição |
+**Automatize a burocracia. Preserve a criatividade. Amplifique a inteligência.**
+
+### Ecossistema
+
+| Módulo | Estado de desenvolvimento | Propósito |
 |---|---|---|
-| [**Creative Brain AI**](projects/creative-brain-ai/README.pt-BR.md) | ✅ Disponível · v0.2 | *Your Second Brain. Your Creative Engine.* Insights de vídeos com Gemini, contexto criativo com a origem de cada informação e o **VIDEO EDITOR AI**, pipeline local que transcreve, corta e legenda vídeos verticais curtos. |
-| Personal OS AI | 🗓️ Planejado | Espaço reservado em `projects/personal-os-ai/`. Entra depois da própria revisão de segurança e privacidade. |
-| OS Brain Core | 🗓️ Planejado | `core/`: base compartilhada, extraída dos projetos só quando houver duplicação real. |
+| [**Creative Brain AI**](projects/creative-brain-ai/README.pt-BR.md) | Disponível · v0.2 | Insights de vídeos com Gemini, contexto criativo com origem das informações e VIDEO EDITOR AI, pipeline local de transcrição, cortes e legendas de vídeos verticais curtos. |
+| Personal OS AI | Protótipo local · em validação | Secretário executivo e orquestração via Hermes e WhatsApp. |
+| Voice Brain | Implementação local · em validação | Transcrição local e captura privada de pensamentos. |
+| Creative Brain Bridge | Em desenvolvimento · testes simulados | Conectar a captura de vídeos pelo WhatsApp ao Creative Brain, Obsidian e busca semântica local. |
+| OCTOPUS | Implementação local · publicação pendente | Organização, indexação e conexões de conhecimento. |
+| Self Insight Engine | Experimento privado | Reflexão longitudinal e descoberta de insights, com controle de acesso separado. |
+| OS Brain Core | Planejado | Roteamento, filas, cotas, permissões, recursos e notificações compartilhados. |
+| Life Manager | Planejado | Tarefas, lembretes, agenda e planejamento diário. |
+| Personal Backoffice | Visão de longo prazo | Memória, briefings proativos, projetos, comunicação, documentos e finanças. |
+
+Somente o Creative Brain AI está distribuído como implementação disponível neste repositório. Protótipos locais e experimentos privados não são versões públicas. Funcionalidades planejadas ainda não estão disponíveis.
+
+### Princípios
+
+- **Direção humana, operação pela IA.** Automatizar tarefas repetitivas, preservando o julgamento humano e a aprovação de ações sensíveis.
+- **Privacidade local-first.** Acervos privados, bancos e credenciais fora do Git. Processamento externo sujeito a políticas explícitas de dados.
+- **IA econômica e honesta.** Respeitar orçamentos configurados, coordenar cotas e separar afirmações da fonte de interpretações. Gratuidade não é garantia permanente.
+- **Não destrutivo por padrão.** Preservar fontes e evitar sobrescritas silenciosas ou exclusões não autorizadas.
+- **Modularidade.** Extrair componentes para `core/` apenas quando houver necessidade comprovada. Preservar barreiras de segurança independentes.
+- **Testes antes da autonomia.** Priorizar testes offline e validação real controlada antes de ativar rotinas automáticas.
+
+### Roadmap
+
+| Etapa | Foco |
+|---|---|
+| Foundation | Estabilizar o Personal OS e validar as proteções. |
+| Capture | Validar Voice Brain e Creative Brain Bridge; coordenar cotas do Daily Insights. |
+| Core | Extrair infraestrutura compartilhada comprovada. |
+| Life Automation | Tarefas, lembretes e planejamento em linguagem natural. |
+| Proactive Intelligence | Briefings, memória aprovada e acompanhamento de projetos. |
+| Personal Backoffice | Comunicação, documentos e finanças com permissões explícitas. |
+| Autonomous OS | Coordenar rotinas autorizadas entre módulos. |
 
 ### Início rápido — Creative Brain AI
 
@@ -99,20 +185,29 @@ Copy-Item .env.example .env      # edite; nunca versione
 npm test                         # offline: sem rede e sem APIs pagas
 ```
 
-Também dá para rodar os testes da raiz com `npm test` (o comando delega ao projeto). Guia completo: [projects/creative-brain-ai/README.pt-BR.md](projects/creative-brain-ai/README.pt-BR.md).
+Também é possível executar `npm test` na raiz do repositório. Guia completo: [Creative Brain AI em português](projects/creative-brain-ai/README.pt-BR.md).
 
 ### Plataformas
 
-A plataforma principal é o Windows 11. No Linux, a suíte de testes do Creative Brain AI passa (Node.js 22 + FFmpeg); os fluxos de ponta a ponta não foram verificados. O macOS não foi testado.
+Windows 11 é a plataforma principal. A suíte de testes do Creative Brain AI passou no Linux (Node.js 22 + FFmpeg), mas os fluxos de ponta a ponta não foram verificados nessa plataforma. O macOS não foi testado.
 
-### Princípios
+### Documentação
 
-- **Local-first.** Mídia, contexto pessoal, bancos e credenciais ficam no seu computador e fora do Git.
-- **IA econômica e honesta.** Tetos de custo, e as afirmações da IA ficam separadas das interpretações.
-- **Nada é destruído.** Toda saída é versionada.
-- **Projetos independentes.** Nada é compartilhado até ser promovido de forma deliberada ao `core/`.
-- **Testes offline.**
+| Documento | Descrição |
+|---|---|
+| [Visão](docs/VISION.md) | Missão e direção estratégica |
+| [Arquitetura](docs/ARCHITECTURE.md) | Módulos, fluxos de dados e fronteiras de confiança |
+| [Privacidade](docs/PRIVACY.md) | Classificação e regras de processamento de dados |
+| [Autonomia](docs/AUTONOMY.md) | Níveis de autonomia e critérios de aprovação |
+| [Roadmap](docs/ROADMAP.md) | Prioridades de desenvolvimento |
+| [Innovation Backlog](docs/BACKLOG.md) | Novas capacidades e critérios de priorização |
 
 ### Contribuição, segurança e licença
 
-[CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [docs/ROADMAP.md](docs/ROADMAP.md) · [Licença MIT](LICENSE)
+[CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md) · [Licença MIT](LICENSE)
+
+Consulte também as licenças e os avisos de terceiros de cada projeto.
+
+---
+
+<p align="center"><strong>OS BRAIN — Think. Create. Automate. Evolve.</strong></p>
