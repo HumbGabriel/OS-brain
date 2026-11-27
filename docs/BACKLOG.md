@@ -50,6 +50,7 @@
 | B-005 | Intenções em linguagem natural por regras locais | 29 | P1 | registrada |
 | B-006 | Política de notificações (silêncio, agrupamento, deduplicação) | 26 | P1 | registrada |
 | B-007 | Limpeza segura dos registros originais com conteúdo pessoal | 24 | P2 | registrada |
+| B-008 | Processamento compartilhado de vídeos (Daily Insights + captura pelo WhatsApp) | 31 | P0 | aprovada conceitualmente · bloqueada até a fase 3 da ponte |
 
 ### B-001 — Cota única para todos os módulos de IA
 - Problema: módulos que chamam a IA por fora do controle central podem esgotar a cota gratuita ou gerar custo.
@@ -77,6 +78,38 @@
 - Riscos: virar ruído; dados incompletos.
 - Pontuação: tempo 4 · carga 5 · frequência 5 · confiabilidade 4 · privacidade 4 · custo 5 · manutenção 3 = 30
 - Critérios de conclusão: briefing configurável, curto e sem conteúdo restrito enviado a modelos.
+
+### B-008 — Processamento compartilhado de vídeos (Daily Insights + captura pelo WhatsApp)
+- Problema: o resumo diário da playlist e a captura manual de vídeos pelo WhatsApp fazem a mesma coisa por caminhos diferentes. São dois clientes de IA, duas persistências, e o resumo diário fica fora do controle central de cotas.
+- Benefício esperado: um único caminho de processamento de vídeo. Isso traz:
+  - mesma fila (deduplicação, cancelamento, recuperação);
+  - mesma reserva de cota (requisições, tokens por minuto, margem do assistente);
+  - mesmo gravador de conhecimento no Obsidian;
+  - nenhum risco de custo descoordenado.
+- Dependências:
+  - **fase 3 do Creative Brain Bridge**: validação real do modelo gratuito com entrada de vídeo, calibração do consumo de tokens e fonte de metadados verificados;
+  - confirmação, pelo proprietário, de que os projetos de IA usados não têm faturamento;
+  - [ADR 0001](decisions/0001-ia-gratuita-sem-fallback.md) e [ADR 0004](decisions/0004-core-por-extracao.md).
+- Complexidade: média · Custo: R$ 0
+- Riscos:
+  - estimativa de tokens imprecisa para vídeo (o raciocínio do modelo domina o consumo);
+  - mudança de comportamento do resumo diário, que hoje é um lote único;
+  - acoplamento prematuro, que exige extração e não uma cópia.
+- Pontuação: tempo 3 · carga 4 · frequência 5 · confiabilidade 4 · privacidade 5 · custo 5 · manutenção 5 = 31
+- Prioridade: P0 (risco de custo) · implementação **não autorizada** nesta etapa.
+- Plano em duas etapas, sem duplicar funcionalidades:
+  1. **Adaptador mínimo e reversível**: reserva de cota antes da chamada e registro depois; chave e modelo do orquestrador; desligado por padrão.
+  2. **Convergência**: o resumo diário passa a produzir itens na fila da ponte, um vídeo por item, e o segundo cliente de IA é removido.
+- Garantias até a implementação:
+  - o funcionamento original do Daily Insights é preservado;
+  - todos os agendamentos ficam desativados;
+  - nenhuma chave ou modelo é alterado.
+- Critérios de conclusão:
+  - toda chamada de vídeo, manual ou diária, reserva antes e registra depois no controle único;
+  - testes simulados com rede bloqueada;
+  - rollback por configuração;
+  - nenhuma execução sem a chave e o modelo do orquestrador;
+  - agendamento só com aprovação.
 
 ### B-004 a B-007
 Registrados para detalhamento quando entrarem em avaliação.

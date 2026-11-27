@@ -2,14 +2,18 @@
 
 **EN summary:** ecosystem map, module status, data flows, trust boundaries and the shared components that will form OS Brain Core — extracted only from mechanisms already proven in two real modules.
 
-## Legenda de estado
+## Como o estado é medido
 
-| Selo | Significado |
+O estado de cada módulo é descrito por **evidências separadas**, não por um rótulo único:
+
+| Dimensão | Significa |
 |---|---|
-| 🟢 **Operacional** | Em uso real, validado com dados reais |
-| 🟡 **Em validação** | Implementado; aguardando ou passando por teste real controlado |
-| 🔵 **Simulado** | Implementado e testado só com dados fictícios; desativado |
-| ⚪ **Planejado** | Ainda não implementado |
+| **Implementação** | Existe código funcional (✅), parcial (◐) ou nenhum (—) |
+| **Testes simulados** | Passa em testes automáticos com dados fictícios e sem rede |
+| **Validação real** | Foi usado com dados reais, em teste controlado ou uso cotidiano |
+| **Distribuição** | Publicado neste repositório como implementação disponível |
+
+Rótulos usados no README e nas páginas de módulo: **Disponível** · **Protótipo local / Implementação local** · **Em validação** · **Testes simulados** · **Experimento privado** · **Planejado**. Planejado não é promessa de funcionalidade.
 
 ## Mapa
 
@@ -33,22 +37,22 @@
                                                      └─► Obsidian (notas novas, nunca sobrescritas)
 ```
 
+*Arquitetura-alvo: nem todas as integrações do diagrama estão ativas. Ver o estado de cada uma abaixo.*
+
 ## Estado dos módulos
 
-| Módulo | Estado | Observação |
-|---|---|---|
-| Personal OS AI — núcleo (WhatsApp, modelo gratuito sem fallback, controle de cotas, Media Guard, KILL, auditoria) | 🟢 Operacional | Ambiente Hermes próprio e isolado |
-| Personal OS AI — Lifecycle V3 (iniciar, parar, reiniciar, status, monitor) | 🟢 Operacional | Idempotente, com trava e recuperação de órfãos |
-| Veto pré-modelo para mídia e conteúdo de voz | 🟢 Operacional | 3ª barreira, no gancho anterior a qualquer inferência |
-| Voice Brain | 🟡 Em validação | Transcrição local (whisper.cpp), acervo privado; rota desligada até o teste real |
-| Creative Brain Bridge | 🔵 Simulado | Fase 2 concluída; plugin desativado; validação real nas fases 3 a 5 |
-| Creative Brain AI (ingestão de vídeo, notas, contexto criativo, editor de vídeo) | 🟢 Operacional | Uso manual pela linha de comando |
-| Daily Insights (resumo diário de playlist) | 🟡 Em revisão | Sem agendamento ativo; migração para a cota central em preparação |
-| OCTOPUS (inventário, organização, índice semântico local) | 🟢 Operacional | Fora do repositório; privado |
-| Self Insight Engine | 🟢 Operacional (privado) | Isolado: nenhum outro módulo acessa seus dados |
-| Claude Bridge (executor técnico restrito) | 🔵 Simulado | Execução desligada |
-| Memória com aprovação (Hermes) | 🟢 Operacional, parcial | Gravação só após aprovação; sem retenção/esquecimento |
-| Life Manager · Personal Memory · Communication · Finance · Project · Document · Proactive | ⚪ Planejado | Ver [ROADMAP.md](ROADMAP.md) |
+| Módulo | Rótulo | Implementação | Testes simulados | Validação real | Distribuição |
+|---|---|---|---|---|---|
+| Creative Brain AI | Disponível · v0.2 | ✅ | ✅ | ✅ ingestão e resumo diário em uso manual; modo estendido para orquestradores só simulado | ✅ neste repositório |
+| Personal OS AI | Protótipo local · em validação | ✅ conversa, cotas, filtro de mídia, KILL, auditoria, ciclo de vida | ✅ | ✅ uso real controlado pelo WhatsApp | — publicação pendente |
+| Voice Brain | Implementação local · em validação | ✅ | ✅ | ◐ benchmark offline com áudio sintético; teste pelo WhatsApp pendente | — |
+| Creative Brain Bridge | Em desenvolvimento · testes simulados | ✅ (desativado) | ✅ | — fases 3 a 5 pendentes | — |
+| Daily Insights | Implementação local · em revisão | ✅ | — (`--dry-run` sem IA) | ◐ execuções manuais com erros; sem agendamento | — |
+| OCTOPUS | Implementação local · publicação pendente | ✅ | ◐ | ✅ inventário e índice semântico local em uso | — |
+| Self Insight Engine | Experimento privado | ✅ | ✅ | ◐ relatórios locais | — (acesso isolado) |
+| Claude Bridge (executor técnico) | Protótipo · execução desligada | ◐ | ✅ | — | — |
+| OS Brain Core | Planejado | — (componentes existem só dentro dos módulos) | — | — | — |
+| Life Manager · Personal Backoffice | Planejado / visão de longo prazo | — | — | — | — |
 
 ## Fronteiras de confiança
 

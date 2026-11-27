@@ -121,6 +121,8 @@ Windows 11 is the primary platform. The Creative Brain AI test suite has passed 
 | [Autonomy](docs/AUTONOMY.md) | Autonomy levels and approval criteria |
 | [Roadmap](docs/ROADMAP.md) | Development priorities |
 | [Innovation Backlog](docs/BACKLOG.md) | Proposed capabilities and prioritization |
+| [Architecture decisions](docs/decisions/) | Architecture decision records (ADRs) |
+| [Modules](docs/modules/) | Status, interfaces and limits of each module |
 
 ### Contributing, security and license
 
@@ -201,6 +203,8 @@ Windows 11 é a plataforma principal. A suíte de testes do Creative Brain AI pa
 | [Autonomia](docs/AUTONOMY.md) | Níveis de autonomia e critérios de aprovação |
 | [Roadmap](docs/ROADMAP.md) | Prioridades de desenvolvimento |
 | [Innovation Backlog](docs/BACKLOG.md) | Novas capacidades e critérios de priorização |
+| [Decisões de arquitetura](docs/decisions/) | Registros de decisão (ADRs) |
+| [Módulos](docs/modules/) | Estado, interfaces e limites de cada módulo |
 
 ### Contribuição, segurança e licença
 
