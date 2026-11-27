@@ -9,7 +9,7 @@
 
 | Prioridade | Item | Estado |
 |---|---|---|
-| **P0** | Voice Brain: concluir a validação real | Implementação local · em validação (teste real pelo WhatsApp pendente) |
+| **P0** | Voice Brain: concluir a validação operacional | Fluxo principal validado pelo WhatsApp real (Etapa 4 aprovada com ressalvas); validação operacional de sete dias em andamento |
 | **P0** | Creative Brain Bridge: fases 3 a 5 (validação real, OCTOPUS e Obsidian, ativação), cada uma com autorização própria | Em desenvolvimento · testes simulados (fase 2 concluída) |
 | **P0** | Daily Insights: eliminar o risco de custo e de cotas descoordenadas ([B-008](BACKLOG.md#b-008--processamento-compartilhado-de-vídeos-daily-insights--captura-pelo-whatsapp)) | Auditoria concluída; integração aprovada conceitualmente e bloqueada até a fase 3 da ponte; agendamentos desativados |
 | **P1** | OS BRAIN Core mínimo, extraído de componentes já validados | Planejado |

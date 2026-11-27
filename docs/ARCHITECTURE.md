@@ -10,7 +10,7 @@ O estado de cada módulo é descrito por **evidências separadas**, não por um 
 |---|---|
 | **Implementação** | Existe código funcional (✅), parcial (◐) ou nenhum (—) |
 | **Testes simulados** | Passa em testes automáticos com dados fictícios e sem rede |
-| **Validação real** | Foi usado com dados reais, em teste controlado ou uso cotidiano |
+| **Validação real** | Foi usado com dados reais. **Funcional:** o fluxo funciona com dados reais. **Operacional:** funciona de forma confiável por um período de uso |
 | **Distribuição** | Publicado neste repositório como implementação disponível |
 
 Rótulos usados no README e nas páginas de módulo: **Disponível** · **Protótipo local / Implementação local** · **Em validação** · **Testes simulados** · **Experimento privado** · **Planejado**. Planejado não é promessa de funcionalidade.
@@ -45,7 +45,7 @@ Rótulos usados no README e nas páginas de módulo: **Disponível** · **Protó
 |---|---|---|---|---|---|
 | Creative Brain AI | Disponível · v0.2 | ✅ | ✅ | ✅ ingestão e resumo diário em uso manual; modo estendido para orquestradores só simulado | ✅ neste repositório |
 | Personal OS AI | Protótipo local · em validação | ✅ conversa, cotas, filtro de mídia, KILL, auditoria, ciclo de vida | ✅ | ✅ uso real controlado pelo WhatsApp | — publicação pendente |
-| Voice Brain | Implementação local · em validação | ✅ | ✅ | ◐ benchmark offline com áudio sintético; teste pelo WhatsApp pendente | — |
+| Voice Brain | Implementação local · fluxo principal validado pelo WhatsApp real · em validação operacional (7 dias) | ✅ | ✅ | ✅ funcional (com ressalvas); ◐ operacional em andamento | — |
 | Creative Brain Bridge | Em desenvolvimento · testes simulados | ✅ (desativado) | ✅ | — fases 3 a 5 pendentes | — |
 | Daily Insights | Implementação local · em revisão | ✅ | — (`--dry-run` sem IA) | ◐ execuções manuais com erros; sem agendamento | — |
 | OCTOPUS | Implementação local · publicação pendente | ✅ | ◐ | ✅ inventário e índice semântico local em uso | — |

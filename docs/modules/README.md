@@ -6,7 +6,7 @@ Uma página por módulo, com as evidências de estado (implementação · testes
 |---|---|
 | [Creative Brain AI](creative-brain-ai.md) | Disponível · v0.2 |
 | [Personal OS AI](personal-os-ai.md) | Protótipo local · em validação |
-| [Voice Brain](voice-brain.md) | Implementação local · em validação |
+| [Voice Brain](voice-brain.md) | Implementação local · fluxo principal validado pelo WhatsApp real · em validação operacional |
 | [Creative Brain Bridge](creative-brain-bridge.md) | Em desenvolvimento · testes simulados |
 | [Daily Insights](daily-insights.md) | Implementação local · em revisão |
 | [OCTOPUS](octopus.md) | Implementação local · publicação pendente |

@@ -28,7 +28,7 @@ The goal is not to outsource human thinking, but to free up time and attention f
 |---|---|---|
 | [**Creative Brain AI**](projects/creative-brain-ai/) | Available · v0.2 | Your Second Brain. Your Creative Engine. Video insights with Gemini, provenance-tagged creative context and VIDEO EDITOR AI, a local pipeline for transcribing, cutting and captioning short vertical videos. |
 | Personal OS AI | Local prototype · in validation | Personal executive assistant and orchestration through Hermes and WhatsApp. |
-| Voice Brain | Local implementation · in validation | Local speech transcription and private thought capture. |
+| Voice Brain | Local implementation · main flow validated on real WhatsApp · 7-day operational validation | Local speech transcription and private thought capture. |
 | Creative Brain Bridge | In development · simulated tests | Connect video capture through WhatsApp to Creative Brain, Obsidian and local semantic retrieval. |
 | OCTOPUS | Local implementation · release pending | Knowledge organization, semantic indexing and connections. |
 | Self Insight Engine | Private experiment | Longitudinal reflection and insight discovery, with separate access controls. |
@@ -146,7 +146,7 @@ O objetivo não é terceirizar o pensamento humano, mas recuperar tempo e atenç
 |---|---|---|
 | [**Creative Brain AI**](projects/creative-brain-ai/README.pt-BR.md) | Disponível · v0.2 | Insights de vídeos com Gemini, contexto criativo com origem das informações e VIDEO EDITOR AI, pipeline local de transcrição, cortes e legendas de vídeos verticais curtos. |
 | Personal OS AI | Protótipo local · em validação | Secretário executivo e orquestração via Hermes e WhatsApp. |
-| Voice Brain | Implementação local · em validação | Transcrição local e captura privada de pensamentos. |
+| Voice Brain | Implementação local · fluxo principal validado pelo WhatsApp real · validação operacional de sete dias | Transcrição local e captura privada de pensamentos. |
 | Creative Brain Bridge | Em desenvolvimento · testes simulados | Conectar a captura de vídeos pelo WhatsApp ao Creative Brain, Obsidian e busca semântica local. |
 | OCTOPUS | Implementação local · publicação pendente | Organização, indexação e conexões de conhecimento. |
 | Self Insight Engine | Experimento privado | Reflexão longitudinal e descoberta de insights, com controle de acesso separado. |

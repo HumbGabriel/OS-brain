@@ -51,6 +51,13 @@
 | B-006 | Política de notificações (silêncio, agrupamento, deduplicação) | 26 | P1 | registrada |
 | B-007 | Limpeza segura dos registros originais com conteúdo pessoal | 24 | P2 | registrada |
 | B-008 | Processamento compartilhado de vídeos (Daily Insights + captura pelo WhatsApp) | 31 | P0 | aprovada conceitualmente · bloqueada até a fase 3 da ponte |
+| B-009 | Limpeza segura do cache de mídias descartadas | 28 | P1 | registrada |
+| B-010 | Monitoramento do pico de RAM e da duração das transcrições | 27 | P2 | registrada |
+| B-011 | Eventos de voz na auditoria central | 27 | P2 | registrada |
+| B-012 | Horário original das mensagens nos registros | 25 | P3 | registrada |
+| B-013 | Validação observável do filtro de citações | 27 | P1 (privacidade) | registrada |
+| B-014 | Proteção independente contra falhas abertas das barreiras da plataforma | 26 | P1 | registrada |
+| B-015 | Política de backup e retenção dos registros de voz | 30 | P1 | registrada |
 
 ### B-001 — Cota única para todos os módulos de IA
 - Problema: módulos que chamam a IA por fora do controle central podem esgotar a cota gratuita ou gerar custo.
@@ -110,6 +117,20 @@
   - rollback por configuração;
   - nenhuma execução sem a chave e o modelo do orquestrador;
   - agendamento só com aprovação.
+
+### B-009 a B-015 — Melhorias do Voice Brain (origem: validação funcional da Etapa 4)
+
+Registradas sem implementação. Nenhuma delas autoriza exclusão automática de arquivos.
+
+| ID | Problema | Benefício | Dependências | Complexidade · Custo | Riscos | Pontuação (tempo·carga·freq·conf·priv·custo·manut) | Critério de conclusão |
+|---|---|---|---|---|---|---|---|
+| B-009 | Mídias descartadas (ex.: imagens) ficam no cache local da plataforma | Menos resíduo privado em disco | Definição de política com o proprietário | baixa · R$ 0 | Apagar algo necessário | 2·4·4·4·5·5·4 = 28 | Limpeza só de mídias **descartadas**, com registro, prazo aprovado e teste; nunca áudios do acervo |
+| B-010 | Pico de RAM e duração por transcrição não são registrados | Calibrar limites e detectar degradação | Fila do Voice Brain | baixa · R$ 0 | Overhead mínimo | 2·3·5·4·5·5·3 = 27 | Métricas por trabalho visíveis no status, sem conteúdo |
+| B-011 | Eventos de voz não aparecem na auditoria central | Rastreabilidade única | Auditoria com lista branca de campos | baixa · R$ 0 | Registrar conteúdo por engano | 1·3·5·5·5·5·3 = 27 | Eventos (recebido, armazenado, falha) sem texto nem identificadores |
+| B-012 | A data de gravação usa o horário de recebimento | Cronologia exata | Horário original exposto pela plataforma | baixa · R$ 0 | Horário ausente ou fuso errado | 1·2·5·4·5·5·3 = 25 | Horário original quando disponível; recebimento como alternativa declarada |
+| B-013 | A barreira que bloqueia citações não deixa registro observável | Prova de funcionamento em uso real | Registro de descarte sem conteúdo | baixa · R$ 0 | Registrar conteúdo citado | 1·4·3·5·5·5·4 = 27 (prioridade P1 por tratar de privacidade) | Teste real com o descarte registrado por camada |
+| B-014 | Se as barreiras de entrada falharem juntas, a plataforma deixa passar | Defesa que não depende da própria plataforma | Desenho próprio; possível impacto em desempenho | alta · R$ 0 | Complexidade; falsos bloqueios | 1·4·5·4·5·5·2 = 26 | Proteção independente validada em teste de falha simultânea |
+| B-015 | Não há política formal de backup e retenção dos registros de voz | Nada se perde; retenção decidida, não acidental | Destino de backup local fora de pastas sincronizadas | média · R$ 0 | Backup expor dados `restricted` | 3·5·4·4·5·5·4 = 30 | Política aprovada; backup testado com restauração; retenção explícita |
 
 ### B-004 a B-007
 Registrados para detalhamento quando entrarem em avaliação.
