@@ -13,8 +13,8 @@
 | **P0** | Creative Brain Bridge: fases 3 a 5 (validação real, OCTOPUS e Obsidian, ativação), cada uma com autorização própria | Em desenvolvimento · testes simulados (fase 2 concluída) |
 | **P0** | Daily Insights: eliminar o risco de custo e de cotas descoordenadas ([B-008](BACKLOG.md#b-008--processamento-compartilhado-de-vídeos-daily-insights--captura-pelo-whatsapp)) | Auditoria concluída; integração aprovada conceitualmente e bloqueada até a fase 3 da ponte; agendamentos desativados |
 | **P1** | OS BRAIN Core mínimo, extraído de componentes já validados | Planejado |
-| **P1** | Life Manager: tarefas, agenda e lembretes | Planejado |
-| **P1** | Morning Briefing e Daily Review | Planejado |
+| **P1** | Life Manager: tarefas, agenda e lembretes | Implementação local em uso: dashboard, assistente determinístico e Google Calendar com sincronização automática validada em ambiente real. Pendentes: LLM local (bloqueado por RAM), WhatsApp e publicação do código após auditoria |
+| **P1** | Morning Briefing e Daily Review | Geradores locais no Life Manager (sob pedido no assistente); envio proativo ainda desativado |
 | **P2** | Personal Memory e Project Manager | Planejado |
 | **P3** | Communication, Document Manager e Finance Brain | Planejado |
 
@@ -36,6 +36,7 @@
 - [ ] Escopo do OS Brain Core definido pela duplicação real entre projetos ([ADR 0004](decisions/0004-core-por-extracao.md)).
 - [ ] npm workspaces quando dois projetos Node compartilharem ferramentas.
 - [ ] Tokens de design da identidade Imperial Purple (`docs/brand/`).
+- [x] Site institucional no GitHub Pages (`site/`, publicado por GitHub Actions) — ver [SITE.md](SITE.md).
 
 ## Projetos
 

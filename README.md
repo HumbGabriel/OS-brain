@@ -33,8 +33,10 @@ The goal is not to outsource human thinking, but to free up time and attention f
 | OCTOPUS | Local implementation · release pending | Knowledge organization, semantic indexing and connections. |
 | Self Insight Engine | Private experiment | Longitudinal reflection and insight discovery, with separate access controls. |
 | OS Brain Core | Planned | Shared routing, jobs, quotas, permissions, resource management and notifications. |
-| Life Manager | Planned | Tasks, reminders, calendar and daily planning. |
+| [Life Manager](docs/modules/life-manager.md) | Local implementation · Google Calendar validated in real use · private code | Personal dashboard, habits, goals, tasks, events and reminders; deterministic Life Assistant; two-way automatic sync with a dedicated Google Calendar calendar. Local LLM waiting for hardware; WhatsApp planned. |
 | Personal Backoffice | Long-term vision | Memory, proactive briefings, projects, communication, documents and finances. |
+
+Website: **[humbgabriel.github.io/OS-brain](https://humbgabriel.github.io/OS-brain/)** (privacy policy, terms and Google Calendar integration).
 
 Only Creative Brain AI is currently distributed as an available implementation in this repository. Local prototypes and private experiments are not public releases. Planned capabilities are not promises of current functionality.
 
@@ -47,7 +49,8 @@ flowchart TD
     P <--> C[OS Brain Core - planned]
     C --> V[Voice Brain]
     C --> B[Creative Brain Bridge]
-    C --> L[Life Manager - planned]
+    C --> L[Life Manager - local]
+    L <--> G[Google Calendar - dedicated calendar]
     C --> A[Personal Backoffice - planned]
     B --> CB[Creative Brain AI]
     B --> O[OCTOPUS - local]
@@ -151,8 +154,10 @@ O objetivo não é terceirizar o pensamento humano, mas recuperar tempo e atenç
 | OCTOPUS | Implementação local · publicação pendente | Organização, indexação e conexões de conhecimento. |
 | Self Insight Engine | Experimento privado | Reflexão longitudinal e descoberta de insights, com controle de acesso separado. |
 | OS Brain Core | Planejado | Roteamento, filas, cotas, permissões, recursos e notificações compartilhados. |
-| Life Manager | Planejado | Tarefas, lembretes, agenda e planejamento diário. |
+| [Life Manager](docs/modules/life-manager.md) | Implementação local · Google Calendar validado em ambiente real · código privado | Dashboard pessoal, hábitos, metas, tarefas, compromissos e lembretes; Life Assistant determinístico; sincronização automática bidirecional com uma agenda exclusiva do Google Calendar. LLM local aguardando hardware; WhatsApp planejado. |
 | Personal Backoffice | Visão de longo prazo | Memória, briefings proativos, projetos, comunicação, documentos e finanças. |
+
+Site: **[humbgabriel.github.io/OS-brain](https://humbgabriel.github.io/OS-brain/)** (política de privacidade, termos e integração com o Google Calendar).
 
 Somente o Creative Brain AI está distribuído como implementação disponível neste repositório. Protótipos locais e experimentos privados não são versões públicas. Funcionalidades planejadas ainda não estão disponíveis.
 

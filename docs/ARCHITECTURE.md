@@ -52,7 +52,8 @@ Rótulos usados no README e nas páginas de módulo: **Disponível** · **Protó
 | Self Insight Engine | Experimento privado | ✅ | ✅ | ◐ relatórios locais | — (acesso isolado) |
 | Claude Bridge (executor técnico) | Protótipo · execução desligada | ◐ | ✅ | — | — |
 | OS Brain Core | Planejado | — (componentes existem só dentro dos módulos) | — | — | — |
-| Life Manager · Personal Backoffice | Planejado / visão de longo prazo | — | — | — | — |
+| [Life Manager](modules/life-manager.md) | Implementação local · Google Calendar validado em ambiente real | ✅ dashboard, assistente determinístico, hábitos, metas, tarefas, agenda, lembretes, sincronização automática | ✅ 160 testes (Google simulado, rede bloqueada) | ✅ uso pessoal; Google Calendar real (bidirecional, notificações no celular, segundo plano no Windows) | — código privado |
+| Personal Backoffice | Visão de longo prazo | — | — | — | — |
 
 ## Fronteiras de confiança
 

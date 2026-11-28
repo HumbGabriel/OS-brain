@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — OS BRAIN</title>
+<meta name="description" content="Política de Privacidade do OS BRAIN e do aplicativo OS BRAIN Life Manager, incluindo o uso de dados do Google Calendar.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="alternate" hreflang="en" href="en/privacy.html">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/logo.svg" alt="">OS BRAIN</a>
+  <nav class="main" aria-label="Principal">
+    <a href="./">Início</a><a href="google-calendar.html">Google Calendar</a><a href="privacidade.html" aria-current="page">Privacidade</a><a href="termos.html">Termos</a>
+    <a class="lang" href="en/privacy.html" hreflang="en" lang="en">English</a>
+  </nav>
+</div></header>
+<main id="conteudo"><article class="doc wrap">
+<h1>Política de Privacidade</h1>
+<p class="meta">Última atualização: 28 de novembro de 2026 · Aplica-se ao site do OS BRAIN e ao aplicativo <b>OS BRAIN Life Manager</b> (cliente OAuth do projeto “OS Brain Calendar”).</p>
+
+<div class="callout">Resumo: o Life Manager roda no computador do próprio usuário. Ele só acessa uma agenda criada por ele mesmo, chamada <b>OS BRAIN</b>; não acessa suas outras agendas, e-mails ou contatos. Os dados ficam no seu computador, não são vendidos, compartilhados nem usados para publicidade, e não são enviados a modelos de inteligência artificial.</div>
+
+<h2>1. Quem somos</h2>
+<p>O OS BRAIN é um projeto open source mantido por um desenvolvedor individual. O Life Manager é um software local de organização pessoal (hábitos, metas, tarefas, agenda e lembretes). Não existe serviço on-line, servidor do OS BRAIN nem conta de usuário: o aplicativo é executado e armazena dados apenas no computador de quem o utiliza.</p>
+
+<h2>2. Dados do Google acessados</h2>
+<p>O Life Manager solicita um único escopo OAuth: <code>https://www.googleapis.com/auth/calendar.app.created</code>. Com ele, o aplicativo pode:</p>
+<ul>
+  <li>criar uma agenda secundária chamada <b>OS BRAIN</b> e consultar as propriedades dela;</li>
+  <li>criar, ler, alterar e excluir eventos <b>somente dentro dessa agenda</b>.</li>
+</ul>
+<p>O aplicativo <b>não</b> lista nem lê suas outras agendas, e não acessa Gmail, Contatos, Drive ou qualquer outro serviço do Google.</p>
+<div class="table-scroll"><table>
+  <tr><th>O que a permissão do Google autoriza</th><th>O que o Life Manager faz por decisão própria</th></tr>
+  <tr><td>Criar agendas secundárias e ver, criar, alterar e excluir eventos <b>nas agendas criadas pelo aplicativo</b>.</td>
+      <td>Cria e usa <b>uma única</b> agenda (OS BRAIN); nunca cria outras durante a sincronização.</td></tr>
+  <tr><td>Enviar ao Google qualquer evento para essas agendas.</td>
+      <td>Envia somente compromissos que você marcou para o Google; os demais ficam só no computador.</td></tr>
+  <tr><td>Excluir eventos dessas agendas.</td>
+      <td>Só exclui no Google o que você excluiu no Life Manager; um evento apagado no Google nunca é apagado no Life Manager sem a sua confirmação.</td></tr>
+  <tr><td>Alterar eventos dessas agendas.</td>
+      <td>Se o mesmo evento mudou nos dois lados, nada é sobrescrito: você escolhe qual versão manter.</td></tr>
+</table></div>
+
+<h2>3. Como os dados são usados</h2>
+<ul>
+  <li><b>Enviados ao Google</b>: apenas compromissos que você marca explicitamente com “Enviar para o Google Calendar” — título, início, fim, fuso horário, local, lembretes escolhidos e um identificador interno do evento. As notas do compromisso só são enviadas se você ativar essa opção.</li>
+  <li><b>Recebidos do Google</b>: eventos da agenda OS BRAIN (título, horários, local, situação e versão), para manter o Life Manager sincronizado com alterações feitas no celular ou na web.</li>
+  <li>A finalidade é exclusivamente exibir e sincronizar seus próprios compromissos entre o Life Manager e o Google Calendar, inclusive para que o Google Calendar envie as notificações que você configurou.</li>
+</ul>
+
+<h2>4. Armazenamento e segurança</h2>
+<ul>
+  <li>Os eventos sincronizados ficam em um banco de dados local (SQLite) no seu computador, fora de pastas sincronizadas e fora de qualquer repositório de código.</li>
+  <li>O token de atualização OAuth é cifrado com a proteção de dados do Windows (DPAPI), vinculada à sua conta de usuário do Windows. O token de acesso fica apenas na memória, durante o uso.</li>
+  <li>A comunicação acontece somente por HTTPS e somente com os endpoints oficiais do Google (<code>www.googleapis.com</code> e <code>oauth2.googleapis.com</code>).</li>
+  <li>Os registros técnicos e de auditoria do aplicativo não guardam o conteúdo dos eventos nem credenciais.</li>
+</ul>
+
+<h2>5. Compartilhamento</h2>
+<p>Os dados obtidos das APIs do Google <b>não são vendidos, alugados, compartilhados nem transferidos</b> a terceiros, não são usados para publicidade e não são lidos por pessoas além do próprio usuário. Não há servidores do OS BRAIN que recebam esses dados.</p>
+
+<h2>6. Inteligência artificial</h2>
+<p>Os dados do Google Calendar <b>não são enviados a modelos de inteligência artificial</b> e <b>não são usados para desenvolver, melhorar ou treinar modelos de IA ou de aprendizado de máquina</b>, generalizados ou não. O assistente do Life Manager funciona com regras locais e não envia esses dados para fora do computador.</p>
+
+<h2>7. Uso Limitado</h2>
+<p>O uso e a transferência, para qualquer outro aplicativo, de informações recebidas das APIs do Google seguirão a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+
+<h2>8. Retenção e exclusão</h2>
+<ul>
+  <li>Os dados locais permanecem no seu computador até que você os exclua no Life Manager ou apague o banco de dados.</li>
+  <li>Desconectar a integração interrompe a sincronização sem apagar nada. O comando de revogação revoga o acesso no Google e apaga a credencial local.</li>
+  <li>Você também pode revogar o acesso a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> e excluir a agenda OS BRAIN no Google Calendar, o que remove os eventos dela nos servidores do Google.</li>
+</ul>
+
+<h2>9. Este site</h2>
+<p>Este site é estático e hospedado no GitHub Pages. Ele não usa cookies, formulários, scripts de terceiros nem ferramentas de análise. O GitHub pode registrar dados técnicos de acesso (como endereço IP) conforme a <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Declaração de Privacidade do GitHub</a>.</p>
+
+<h2>10. Outros módulos</h2>
+<p>Outros módulos do OS BRAIN têm regras próprias, documentadas no repositório (<a href="https://github.com/HumbGabriel/OS-brain/blob/main/docs/PRIVACY.md">docs/PRIVACY.md</a>). Esta política cobre o acesso a dados do Google feito pelo Life Manager.</p>
+
+<h2>11. Alterações e contato</h2>
+<p>Mudanças nesta política serão publicadas nesta página, com nova data de atualização. Dúvidas podem ser enviadas por <a href="https://github.com/HumbGabriel/OS-brain/issues">GitHub Issues</a> — as issues são públicas: <b>não inclua dados pessoais, compromissos, prints da sua agenda nem credenciais</b>; questões de segurança, pelo canal descrito em <a href="https://github.com/HumbGabriel/OS-brain/blob/main/SECURITY.md">SECURITY.md</a>.</p>
+</article></main>
+<footer><div class="wrap">
+  <span>OS BRAIN · <a href="https://github.com/HumbGabriel/OS-brain/blob/main/LICENSE">licença MIT</a></span>
+  <nav aria-label="Rodapé"><a href="./">Início</a><a href="termos.html">Termos</a><a href="google-calendar.html">Google Calendar</a></nav>
+</div></footer>
+</body>
+</html>

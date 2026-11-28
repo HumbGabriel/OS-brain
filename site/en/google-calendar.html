@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Calendar integration — OS BRAIN Life Manager</title>
+<meta name="description" content="How OS BRAIN Life Manager synchronizes events with a dedicated Google Calendar calendar.">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="alternate" hreflang="pt-BR" href="../google-calendar.html">
+</head>
+<body>
+<a class="skip" href="#conteudo">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="../assets/logo.svg" alt="">OS BRAIN</a>
+  <nav class="main" aria-label="Main">
+    <a href="./">Home</a><a href="google-calendar.html" aria-current="page">Google Calendar</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+    <a class="lang" href="../google-calendar.html" hreflang="pt-BR" lang="pt-BR">Português</a>
+  </nav>
+</div></header>
+<main id="conteudo"><article class="doc wrap">
+<h1>Google Calendar integration</h1>
+<p class="meta">OS BRAIN Life Manager · local implementation in personal use by the developer · not publicly distributed yet</p>
+
+<div class="callout">Life Manager synchronizes events with <b>a dedicated calendar named OS BRAIN</b>, created by the application itself. This lets you see your events on your phone and receive native Google Calendar notifications. Your other calendars are never accessed.</div>
+
+<h2>Requested permission</h2>
+<p>Single scope: <code>calendar.app.created</code> — make secondary calendars and see, create, change and delete events on them. It is the narrowest scope that fits this use: it does not allow reading the account's other calendars.</p>
+
+<h2>How it works</h2>
+<ul>
+  <li><b>Connection</b>: sign-in in the user's own browser, using OAuth for desktop apps (local loopback redirect and PKCE). The OS BRAIN calendar is created in the America/Sao_Paulo time zone.</li>
+  <li><b>Opt-in sending</b>: only events marked with “Send to Google Calendar” leave the computer. In the dashboard, “Send preview” shows what would be sent.</li>
+  <li><b>Two-way sync</b>: changes made in Life Manager go to Google; changes made in the Google Calendar app come back to Life Manager.</li>
+  <li><b>Automatic and manual</b>: after each local change (within seconds) and periodically (every 5 minutes, configurable), even with the dashboard closed. It can be paused, turned off or run manually.</li>
+  <li><b>No duplicates</b>: each event has a fixed identifier at Google, and retries never create copies.</li>
+  <li><b>Conflicts are never silently overwritten</b>: if the same event changes on both sides, the user chooses which version to keep. An event deleted at Google is not deleted in Life Manager without confirmation.</li>
+  <li><b>Notifications</b>: each event can have up to five reminder lead times, which become native Google Calendar reminders.</li>
+</ul>
+
+<h2>Data and privacy</h2>
+<div class="table-scroll"><table>
+  <tr><th>Sent to Google</th><td>Title, start, end, time zone, location, reminders and an internal identifier — only for selected events. Notes only if you turn that on.</td></tr>
+  <tr><th>Received from Google</th><td>Events in the OS BRAIN calendar, to keep both sides in sync.</td></tr>
+  <tr><th>Where it is stored</th><td>Local database on your computer; credential encrypted with Windows DPAPI.</td></tr>
+  <tr><th>What does not happen</th><td>No OS BRAIN server, no selling or sharing, no sending to AI models, no model training.</td></tr>
+</table></div>
+<p>Details in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+<h2>Disconnect and revoke</h2>
+<ul>
+  <li>In the Life Manager dashboard: <b>Disconnect</b> stops synchronization without deleting events.</li>
+  <li>Life Manager's revoke command revokes access at Google and deletes the local credential.</li>
+  <li>At any time: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+</ul>
+
+<h2>Current limitations</h2>
+<ul>
+  <li>Recurring events created at Google are not imported (they show up as a notice).</li>
+  <li>Changes made on the phone may take until the next periodic cycle (5 minutes by default) to appear in Life Manager.</li>
+  <li>With the computer off or asleep, synchronization resumes when it comes back.</li>
+</ul>
+</article></main>
+<footer><div class="wrap">
+  <span>OS BRAIN · <a href="https://github.com/HumbGabriel/OS-brain/blob/main/LICENSE">MIT License</a> · Google Calendar is a trademark of Google LLC.</span>
+  <nav aria-label="Footer"><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</div></footer>
+</body>
+</html>

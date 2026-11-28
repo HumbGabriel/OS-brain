@@ -9,6 +9,7 @@ Uma página por módulo, com as evidências de estado (implementação · testes
 | [Voice Brain](voice-brain.md) | Implementação local · fluxo principal validado pelo WhatsApp real · em validação operacional |
 | [Creative Brain Bridge](creative-brain-bridge.md) | Em desenvolvimento · testes simulados |
 | [Daily Insights](daily-insights.md) | Implementação local · em revisão |
+| [Life Manager](life-manager.md) | Implementação local · Google Calendar validado em ambiente real · código privado |
 | [OCTOPUS](octopus.md) | Implementação local · publicação pendente |
 | [Self Insight Engine](self-insight-engine.md) | Experimento privado |
 | [Módulos planejados](planned.md) | Planejado / visão de longo prazo |

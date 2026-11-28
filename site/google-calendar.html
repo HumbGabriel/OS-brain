@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integração com o Google Calendar — OS BRAIN Life Manager</title>
+<meta name="description" content="Como o OS BRAIN Life Manager sincroniza compromissos com uma agenda exclusiva do Google Calendar.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="alternate" hreflang="en" href="en/google-calendar.html">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/logo.svg" alt="">OS BRAIN</a>
+  <nav class="main" aria-label="Principal">
+    <a href="./">Início</a><a href="google-calendar.html" aria-current="page">Google Calendar</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a>
+    <a class="lang" href="en/google-calendar.html" hreflang="en" lang="en">English</a>
+  </nav>
+</div></header>
+<main id="conteudo"><article class="doc wrap">
+<h1>Integração com o Google Calendar</h1>
+<p class="meta">OS BRAIN Life Manager · implementação local em uso pessoal pelo desenvolvedor · ainda não distribuída publicamente</p>
+
+<div class="callout">O Life Manager sincroniza compromissos com <b>uma agenda exclusiva chamada OS BRAIN</b>, criada pelo próprio aplicativo. Assim você vê seus compromissos no celular e recebe as notificações nativas do Google Calendar. Suas outras agendas nunca são acessadas.</div>
+
+<h2>Permissão solicitada</h2>
+<p>Escopo único: <code>calendar.app.created</code> — criar agendas secundárias e ver, criar, alterar e excluir eventos nelas. É o escopo mais restrito que atende ao uso: ele não permite ler as demais agendas da conta.</p>
+
+<h2>Como funciona</h2>
+<ul>
+  <li><b>Conexão</b>: login no navegador do próprio usuário, com OAuth para aplicativos de computador (redirecionamento local e PKCE). A agenda OS BRAIN é criada no fuso America/Sao_Paulo.</li>
+  <li><b>Envio por escolha</b>: só saem do computador os compromissos marcados com “Enviar para o Google Calendar”. No painel, a “Prévia do envio” mostra o que seria enviado.</li>
+  <li><b>Sincronização nos dois sentidos</b>: alterações feitas no Life Manager vão para o Google; alterações feitas no app Google Agenda voltam para o Life Manager.</li>
+  <li><b>Automática e manual</b>: após cada alteração local (em segundos) e periodicamente (a cada 5 minutos, configurável), inclusive com o painel fechado. Pode ser pausada, desativada ou executada manualmente.</li>
+  <li><b>Sem duplicações</b>: cada compromisso tem um identificador fixo no Google, e reenvios não criam cópias.</li>
+  <li><b>Conflitos nunca são sobrescritos em silêncio</b>: se o mesmo compromisso mudar dos dois lados, o usuário escolhe qual versão manter. Um evento apagado no Google não é apagado no Life Manager sem confirmação.</li>
+  <li><b>Notificações</b>: para cada compromisso é possível definir até cinco antecedências, que viram lembretes nativos do Google Calendar.</li>
+</ul>
+
+<h2>Dados e privacidade</h2>
+<div class="table-scroll"><table>
+  <tr><th>O que vai ao Google</th><td>Título, início, fim, fuso, local, lembretes e um identificador interno — somente dos compromissos selecionados. Notas só se você ativar.</td></tr>
+  <tr><th>O que vem do Google</th><td>Eventos da agenda OS BRAIN, para manter os dois lados iguais.</td></tr>
+  <tr><th>Onde fica</th><td>Banco local no seu computador; credencial cifrada com DPAPI do Windows.</td></tr>
+  <tr><th>O que não acontece</th><td>Nenhum servidor do OS BRAIN, nenhuma venda ou compartilhamento, nenhum envio a modelos de IA, nenhum treinamento de modelos.</td></tr>
+</table></div>
+<p>Detalhes na <a href="privacidade.html">Política de Privacidade</a>.</p>
+
+<h2>Desconectar e revogar</h2>
+<ul>
+  <li>No painel do Life Manager: <b>Desconectar</b> interrompe a sincronização sem apagar compromissos.</li>
+  <li>O comando de revogação do Life Manager revoga o acesso no Google e apaga a credencial local.</li>
+  <li>A qualquer momento: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+</ul>
+
+<h2>Limitações atuais</h2>
+<ul>
+  <li>Eventos recorrentes criados no Google não são importados (aparecem como aviso).</li>
+  <li>Alterações feitas no celular podem levar até o próximo ciclo periódico (5 minutos, por padrão) para aparecer no Life Manager.</li>
+  <li>Com o computador desligado ou suspenso, a sincronização é retomada quando ele volta.</li>
+</ul>
+</article></main>
+<footer><div class="wrap">
+  <span>OS BRAIN · <a href="https://github.com/HumbGabriel/OS-brain/blob/main/LICENSE">licença MIT</a> · Google Calendar é marca do Google LLC.</span>
+  <nav aria-label="Rodapé"><a href="./">Início</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></nav>
+</div></footer>
+</body>
+</html>
