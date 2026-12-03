@@ -68,3 +68,8 @@ dist/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Infra privada da VPS — nunca publicar (T-006, 2026-12-03)
+# Contém IPs, fingerprints, IDs de firewall e dados operacionais sensíveis.
+/infra/
+/docs/VPS-*
